@@ -48,5 +48,9 @@ body{
 }
 .link{
     text-decoration: none;
-    color:black
+    color:black;
+    transition: 0.1s linear;
+}
+.link:hover{
+    transform:scale(1.05)
 }
