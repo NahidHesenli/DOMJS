@@ -12,7 +12,7 @@ logoimg.src="./images/Meubel House_Logos-05.svg"
 logo.append(logotext,logoimg)
 logo.className="logo"
 elementsbox.append(logo)
-const links=document.createElement("div")
+const links=document.createElement("nav")
 links.className="links"
 const hlink=document.createElement("a")
 const slink=document.createElement("a")
